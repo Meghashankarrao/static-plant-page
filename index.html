@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../DEPLOY/styles.css">
+</head>
+<body>
+  <div class="main">
+    <div class="left">
+        <img class="logo" width="140px" src="../DEPLOY/images/logo.png"  alt="">
+        <div class="content">
+          <h1>Add plants to <br> your living space</h1>
+          <p>Plants are an inexpensive means to accessorizing your space<br>and addind color and texture.</p>
+          <button>LEARN MORE</button>
+        </div>
+       
+    </div>
+    <div class="right">
+     <div class="images">
+      <img id="Slide" src="../DEPLOY/images/pic-1.jpg" alt="">
+     </div>
+     <div class="para">
+      <h2>Where can I find ideas for small rooms?</h2>
+      <hr>
+      <p>They can absorb pollutants and remove harmful gases from the air. No home comes without these wonderful greens! Desgining small rooms comes with a completely different challenge.</p>
+
+     </div>
+     <div class="controls">
+      <img id="back" src="../DEPLOY/images/back.png" alt="">
+      <div class="line"> '</div>
+      <img id="next" src="../DEPLOY/images/next.png" alt="">
+     </div>
+
+    </div>
+  </div>
+  <script>
+    var Slide=document.getElementById("Slide");
+    var back=document.getElementById("back");
+    var next=document.getElementById("next");
+    var slideimages=new Array(
+      "../DEPLOY/images/pic-1.jpg",
+      "../DEPLOY/images/pic-2.jpg",
+      "../DEPLOY/images/pic-3.jpg",
+      "../DEPLOY/images/pic-4.jpg",
+    );
+    let i = 0;
+    next.onclick=function(){
+      if(i<3)
+      Slide.src =slideimages[i+1];
+      i++;
+    }
+    back.onclick=function(){
+      if(i>0)
+      Slide.src =slideimages[i-1];
+      i--;
+    }
+  </script>
+</body>
+</html>
